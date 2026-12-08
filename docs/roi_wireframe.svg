@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" width="920" height="560" font-family="'Microsoft YaHei UI', 'PingFang SC', 'Segoe UI', sans-serif">
+  <defs>
+    <pattern id="redStripe" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="12" height="12" fill="#FEF2F2"/>
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#FECACA" stroke-width="4"/>
+    </pattern>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect x="0" y="0" width="920" height="560" rx="16" fill="#F8FAFC"/>
+
+  <!-- Title -->
+  <text x="40" y="42" font-size="20" font-weight="700" fill="#0F172A">区域校准示意图（通用桌面双栏窗口结构）</text>
+  <text x="40" y="66" font-size="13" fill="#475569">绿框为截屏与滚屏范围，红框为代码级绝对禁区（含边界），任何自动鼠标操作落入红框均会立即拦截中止</text>
+
+  <!-- Abstract Desktop Window Frame -->
+  <rect x="40" y="88" width="840" height="432" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+
+  <!-- Window Title Bar -->
+  <path d="M40 100 Q40 88 52 88 L868 88 Q880 88 880 100 L880 124 L40 124 Z" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+  <circle cx="64" cy="106" r="5" fill="#94A3B8"/>
+  <circle cx="82" cy="106" r="5" fill="#94A3B8"/>
+  <circle cx="100" cy="106" r="5" fill="#94A3B8"/>
+  <text x="124" y="111" font-size="12" fill="#64748B">任意 Windows 桌面长页面应用（笔记 / 工单 / 即时通讯 / 文档）</text>
+
+  <!-- Left Sidebar Pane -->
+  <rect x="41" y="125" width="215" height="394" fill="#F8FAFC"/>
+  <line x1="256" y1="125" x2="256" y2="519" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Search box in Left Sidebar -->
+  <rect x="56" y="140" width="184" height="30" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="68" y="159" font-size="12" fill="#94A3B8">🔍 搜索框（Ctrl+F）</text>
+
+  <!-- Abstract List Items -->
+  <rect x="56" y="184" width="184" height="44" rx="6" fill="#E2E8F0"/>
+  <rect x="68" y="196" width="88" height="9" rx="4" fill="#94A3B8"/>
+  <rect x="68" y="211" width="140" height="7" rx="3" fill="#CBD5E1"/>
+
+  <rect x="56" y="238" width="184" height="44" rx="6" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.2"/>
+  <rect x="68" y="250" width="96" height="9" rx="4" fill="#2563EB"/>
+  <rect x="68" y="265" width="132" height="7" rx="3" fill="#93C5FD"/>
+
+  <rect x="56" y="292" width="184" height="44" rx="6" fill="#F1F5F9"/>
+  <rect x="68" y="304" width="76" height="9" rx="4" fill="#94A3B8"/>
+  <rect x="68" y="319" width="120" height="7" rx="3" fill="#CBD5E1"/>
+
+  <rect x="56" y="346" width="184" height="44" rx="6" fill="#F1F5F9"/>
+  <rect x="68" y="358" width="104" height="9" rx="4" fill="#94A3B8"/>
+  <rect x="68" y="373" width="135" height="7" rx="3" fill="#CBD5E1"/>
+
+  <text x="148" y="438" text-anchor="middle" font-size="13" font-weight="600" fill="#64748B">左侧导航 / 条目列表</text>
+  <text x="148" y="458" text-anchor="middle" font-size="11" fill="#94A3B8">（无需框选）</text>
+
+  <!-- Right Pane Top Header -->
+  <rect x="257" y="125" width="622" height="38" fill="#FFFFFF"/>
+  <line x1="257" y1="163" x2="879" y2="163" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="276" y="149" font-size="13" font-weight="600" fill="#334155">当前条目 / 目标标题栏</text>
+
+  <!-- GREEN BOX: content_roi -->
+  <rect x="272" y="174" width="592" height="218" rx="8" fill="#F0FDF4" stroke="#16A34A" stroke-width="2.5" stroke-dasharray="8 4"/>
+  <!-- Abstract content blocks inside content_roi -->
+  <rect x="498" y="186" width="140" height="16" rx="8" fill="#DCFCE7"/>
+  <text x="568" y="198" text-anchor="middle" font-size="10" fill="#15803D">时间分隔 / 章节标题</text>
+
+  <rect x="292" y="212" width="240" height="36" rx="8" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.2"/>
+  <rect x="306" y="224" width="160" height="10" rx="4" fill="#CBD5E1"/>
+
+  <rect x="604" y="258" width="240" height="40" rx="8" fill="#DCFCE7" stroke="#86EFAC" stroke-width="1.2"/>
+  <rect x="620" y="272" width="180" height="10" rx="4" fill="#86EFAC"/>
+
+  <rect x="292" y="308" width="270" height="40" rx="8" fill="#FFFFFF" stroke="#BBF7D0" stroke-width="1.2"/>
+  <rect x="306" y="322" width="210" height="10" rx="4" fill="#CBD5E1"/>
+
+  <!-- Green Badge -->
+  <rect x="284" y="356" width="568" height="28" rx="6" fill="#16A34A"/>
+  <text x="568" y="375" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">① 绿框：content_roi（第 1 次校准 · 可滚动正文截屏区，自动向上/向下翻页）</text>
+
+  <!-- RED BOX: forbidden_input_roi -->
+  <rect x="272" y="404" width="592" height="104" rx="8" fill="url(#redStripe)" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="8 4"/>
+  <!-- Abstract input area & submit button -->
+  <rect x="288" y="418" width="440" height="42" rx="6" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.2"/>
+  <text x="304" y="444" font-size="12" fill="#94A3B8">底部文本输入区（严禁鼠标进入或触发发送）</text>
+  <rect x="742" y="424" width="106" height="32" rx="6" fill="#FECACA" stroke="#DC2626" stroke-width="1.2"/>
+  <text x="795" y="445" text-anchor="middle" font-size="12" font-weight="700" fill="#991B1B">发送 / 提交</text>
+
+  <!-- Red Badge -->
+  <rect x="284" y="472" width="568" height="28" rx="6" fill="#DC2626"/>
+  <text x="568" y="491" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">② 红框：forbidden_input_roi（第 2 次校准 · 绝对禁区，代码级坐标拦截防误触）</text>
+</svg>

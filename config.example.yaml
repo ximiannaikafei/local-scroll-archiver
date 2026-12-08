@@ -1,0 +1,36 @@
+# 物理屏幕坐标 {left, top, width, height}，副屏坐标可为负数。
+# 首次使用请点击界面「框选 / 校准双区」或运行 auto_archive.py --calibrate，依次框选正文截屏区与输入禁区。
+content_roi: null
+# 框选完整的输入与提交区域（输入框 + 提交按钮）。禁区边界同样禁止自动鼠标操作。
+forbidden_input_roi: null
+
+# 自动模式匹配可见窗口标题的子串，忽略大小写；留空时使用倒计时手动切窗。
+window_title_keyword: ""
+# 归档根目录，相对路径以本配置文件所在目录为基准，也可填写本地绝对路径。
+archive_root: archives
+# 最多保存的页数，含首张截屏。命令行或界面可覆盖，范围 1–9999。
+max_pages: 300
+
+# 翻页方式：page_key 使用 PageUp/PageDown，scroll 使用鼠标滚轮。
+scroll_method: page_key
+# 翻页方向：up 向上回溯（PageUp，结束后倒序编号）；down 向下翻页（PageDown，结束后正序编号）。
+scroll_direction: up
+# 使用 scroll 模式时每次滚动的格数；按目标应用实际步幅调节，保留约 20% 重叠区。
+scroll_clicks: 5
+# 每次翻页后等待画面稳定的秒数（建议 0.3–0.5 秒）。
+scroll_delay_sec: 0.4
+# 相邻帧 RGB 缩略图平均绝对差小于等于此值时视为无变化，范围 0–255。
+frame_mad_threshold: 1.0
+# 首次发现无变化时，补滚前额外等待的秒数（防止历史内容加载卡顿误停）。
+unchanged_retry_delay_sec: 1.0
+# 连续无变化达到此次数即自动停机。
+max_unchanged_retries: 3
+
+# 手动切窗和校准前的倒计时秒数。
+countdown_sec: 3
+# 粘贴搜索词后、按一次 Enter 前等待的秒数。
+search_paste_delay_sec: 0.5
+# 确认并移到内容区中心后，等待目标画面渲染的秒数。
+post_switch_delay_sec: 0.5
+# 有截图时在结束后自动打开本次归档目录，急停保留的截图也适用。
+auto_open_folder: true

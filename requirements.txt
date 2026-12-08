@@ -1,0 +1,8 @@
+mss>=10,<11
+PyAutoGUI==0.9.54
+pyperclip>=1.9,<2
+Pillow>=12.2,<14
+PyYAML>=6.0.2,<7
+
+# 可选，仅运行验收测试时需要。
+pytest>=8,<10
